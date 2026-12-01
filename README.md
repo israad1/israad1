@@ -1,6 +1,6 @@
 ### Hi, I'm Israa 👋
 
-I build end-to-end AI products — from data pipelines and backends to the interfaces people actually use. My background in materials science & engineering means I like systems that are measurable, well-modeled, and hold up in the real world.
+I build end-to-end AI products — from data pipelines and backends to the interfaces we can use. My background in materials science & engineering means I like systems that are measurable, well-modeled, and hold up in the real world applications related to both software and hardware.
 
 **Currently into:** LLM agents with real tool use · quantitative finance tooling · voice AI · scientific computing
 
